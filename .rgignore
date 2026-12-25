@@ -1,0 +1,14 @@
+# Exclude generated build outputs and local scratch directories from ripgrep / agent search.
+**/node_modules/
+**/target/
+dist/
+installer/
+.claude/
+.superpowers/
+*.exe
+*.msi
+*.png
+*.jpg
+*.lock
+package-lock.json
+Cargo.lock
