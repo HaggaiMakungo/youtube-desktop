@@ -17,3 +17,7 @@ winreg = "0.52"
 [[bin]]
 name = "youtube-desktop"
 path = "src/main.rs"
+
+[profile.dev]
+debug = 0
+incremental = false
